@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Tidy Room — 1:1 Web Edition</title>
+  <link rel="icon" type="image/png" href="art/new_ui/coin_paw.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=29" />
+  <link rel="stylesheet" href="css/new-ui.css?v=59" />
+  <link rel="stylesheet" href="css/cheat.css?v=25" />
+</head>
+<body>
+  <div id="game-shell" data-theme="normal" class="new-ui-theme">
+    <!-- ================= GAMEPLAY SCENE ================= -->
+    <div id="gameplay-layer">
+      <canvas id="room-canvas" role="application" aria-label="Study Room"></canvas>
+      <div id="vignette-overlay"></div>
+
+      <!-- Top Gameplay HUD (New Cozy UI 1:1 man_play.psd) -->
+      <div id="hud-top">
+        <div class="top-bar-row">
+          <div id="hud-coin-pill" class="visible">
+            <img class="hc-coin" src="art/new_ui/coin_paw.png?v=4" alt="" draggable="false" />
+            <span class="tr-text">1000</span>
+          </div>
+
+          <div id="level-badge">
+            <span class="tr-text">Level 1</span>
+          </div>
+
+          <div id="timer-pill">
+            <img class="timer-clock" src="art/dialogs/clock_blue.png" alt="" draggable="false" />
+            <span id="timer-text" class="tr-text">02:45</span>
+          </div>
+
+          <div class="hud-right-group">
+            <button id="pause-btn" aria-label="Settings">
+              <img src="art/new_ui/settings_gear.png?v=2" alt="" draggable="false" />
+            </button>
+            <div id="settings-dropdown" aria-hidden="true">
+              <button id="sd-music" class="sd-btn" type="button" aria-label="Music">
+                <img class="sd-ic" src="art/new_ui/icon_music.png?v=2" alt="" draggable="false" />
+                <img class="sd-slash" src="art/new_ui/icon_slash.png?v=2" alt="" draggable="false" />
+              </button>
+              <button id="sd-sound" class="sd-btn" type="button" aria-label="Sound">
+                <img class="sd-ic" src="art/new_ui/icon_sound.png?v=2" alt="" draggable="false" />
+                <img class="sd-slash" src="art/new_ui/icon_slash.png?v=2" alt="" draggable="false" />
+              </button>
+              <button id="sd-vibrate" class="sd-btn" type="button" aria-label="Vibration">
+                <img class="sd-ic" src="art/new_ui/icon_vibrate.png?v=2" alt="" draggable="false" />
+                <img class="sd-slash" src="art/new_ui/icon_slash.png?v=2" alt="" draggable="false" />
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="baskets-row"></div>
+
+        <!-- 7-slot Wooden/Cream Dock (5 Open + 2 Locked) + EgoBucket -->
+        <div id="tray-area">
+          <div id="tray-bar"></div>
+          <div id="ego-bucket">
+            <img class="ego-back" src="art/ui/ego_bucket.png" alt="" draggable="false" />
+            <div class="ego-peeks"></div>
+            <img class="ego-front" src="art/ui/ego_bucket_front.png" alt="" draggable="false" />
+            <span class="ego-count tr-text">0</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ego Bucket Stored Items Popup & First-Time Tooltip -->
+      <div id="ego-popup"></div>
+      <div id="ego-tooltip" class="tr-text-navy"></div>
+
+      <!-- Toast & Basket Category Tooltip -->
+      <div id="hud-toast" class="tr-text-navy"></div>
+      <div id="category-tooltip" class="tr-text-navy"></div>
+      <div id="tray-item-label" aria-hidden="true">
+        <span class="tray-label-arrow"></span>
+        <span class="tray-label-text"></span>
+      </div>
+
+      <!-- Right-Edge Clean Progress Milestone Badge -->
+      <div id="progress-badge">
+        <img class="pb-frame" src="art/ui/progress_frame.png" alt="" draggable="false" />
+        <div class="pb-ring-wrap">
+          <canvas id="pb-canvas"></canvas>
+          <span class="pb-pct tr-text">25%</span>
+        </div>
+        <span class="pb-cap tr-text">Clean</span>
+      </div>
+
+      <!-- Bottom Booster Bar: Magnifier (Left) -> Magic Hand (Center) -> Magic Wand (Right) -->
+      <div id="booster-bar">
+        <div id="booster-magnifier" class="booster-btn" data-pos="left">
+          <img class="b-glow" src="art/boosters/booster_armed_glow.png" alt="" draggable="false" />
+          <img class="b-frame" src="art/new_ui/booster_bg.png" alt="" draggable="false" />
+          <img class="b-icon" src="art/new_ui/booster_magnifier.png" alt="" draggable="false" />
+          <div class="booster-badge-count tr-text">1</div>
+          <img class="booster-badge-add" src="art/boosters/badge_add_green.png" alt="" draggable="false" />
+          <div class="booster-badge-free tr-text">FREE</div>
+        </div>
+
+        <div id="booster-hand" class="booster-btn" data-pos="center">
+          <img class="b-glow" src="art/boosters/booster_armed_glow.png" alt="" draggable="false" />
+          <img class="b-frame" src="art/new_ui/booster_bg.png" alt="" draggable="false" />
+          <img class="b-icon" src="art/new_ui/booster_hand.png" alt="" draggable="false" />
+          <div class="booster-badge-count tr-text">1</div>
+          <img class="booster-badge-add" src="art/boosters/badge_add_green.png" alt="" draggable="false" />
+          <div class="booster-badge-free tr-text">FREE</div>
+        </div>
+
+        <div id="booster-wand" class="booster-btn" data-pos="right">
+          <img class="b-glow" src="art/boosters/booster_armed_glow.png" alt="" draggable="false" />
+          <img class="b-frame" src="art/new_ui/booster_bg.png" alt="" draggable="false" />
+          <img class="b-icon" src="art/new_ui/booster_wand.png" alt="" draggable="false" />
+          <div class="booster-badge-count tr-text">1</div>
+          <img class="booster-badge-add" src="art/boosters/badge_add_green.png" alt="" draggable="false" />
+          <div class="booster-badge-free tr-text">FREE</div>
+        </div>
+      </div>
+
+      <!-- Magic Hand Armed Instruction Banner -->
+      <div id="magic-hand-pill">
+        <img class="mh-bg" src="art/boosters/magic_hand_pill_bg.png" alt="" draggable="false" />
+        <img class="mh-ic" src="art/new_ui/booster_hand.png" alt="" draggable="false" />
+        <span class="mh-text tr-text-navy">You can pick any object, even a covered one!</span>
+      </div>
+
+      <!-- Tutorial Overlay -->
+      <div id="tutorial-layer">
+        <canvas id="tutorial-spotlight"></canvas>
+        <div id="pinch-gesture-box">
+          <div id="tut-pinch-a" class="tut-hand"><img src="art/new_ui/tut_hand.png" alt="" draggable="false" /></div>
+          <div id="tut-pinch-b" class="tut-hand"><img src="art/new_ui/tut_hand.png" alt="" draggable="false" /></div>
+        </div>
+        <div id="tutorial-bubble" class="tr-text"></div>
+        <div id="tut-tap-hand" class="tut-hand"><img src="art/new_ui/tut_hand.png" alt="" draggable="false" /></div>
+      </div>
+
+      <!-- Level 1 Opening Story Dialog Stage (New Cozy Yuna 2-Bubble Chat) -->
+      <div id="lv1-dialog-stage" aria-hidden="true">
+        <div class="lv1-yuna-stack">
+          <img id="yuna-bubble-1" class="lv1-yuna-bubble" src="art/new_ui/yuna_chat_1.png" alt="Yuna: Oh no! My naughty little cats turned the whole study upside down again!" draggable="false" />
+          <img id="yuna-bubble-2" class="lv1-yuna-bubble" src="art/new_ui/yuna_chat_2.png" alt="Yuna: Could you help me pack everything back into the boxes, please?" draggable="false" />
+        </div>
+        <div id="lv1-dlg-tap-hint" class="tr-text">Tap to continue</div>
+      </div>
+
+      <canvas id="vfx-canvas"></canvas>
+    </div>
+
+    <!-- Modal Dialogs & Full-Screen Fail/Lose Overlays -->
+    <div id="dialog-backdrop">
+      <div id="dialog-content-host"></div>
+    </div>
+
+    <!-- Level Win Overlay (New Cozy PERFECT! Screen) -->
+    <div id="win-overlay">
+      <div id="win-coin-bar" class="win-coin-bar">
+        <img id="win-top-coin-icon" class="hc-coin" src="art/new_ui/coin_paw.png" alt="" draggable="false" />
+        <span id="win-top-coin-val" class="tr-text">1000</span>
+      </div>
+      <div class="win-new-stage">
+        <img class="win-perfect-title" src="art/new_ui/win_title.png?v=2" alt="PERFECT!" draggable="false" />
+
+        <div class="win-reward-row">
+          <span id="win-coin-amount" class="tr-text">+30</span>
+          <img class="win-reward-coin" src="art/new_ui/win_coin_paw.png?v=2" alt="" draggable="false" />
+        </div>
+
+        <div class="win-truck-wrap" id="win-truck-wrap">
+          <canvas class="win-truck-smoke-canvas" id="win-truck-smoke-canvas" aria-hidden="true"></canvas>
+          <div class="win-truck-mover" id="win-truck-mover">
+            <img class="win-truck-shadow-img" id="win-truck-shadow" src="art/new_ui/win_shadow.png?v=2" alt="" draggable="false" />
+            <div class="win-truck-body" id="win-truck-body">
+              <img class="win-truck-img" src="art/new_ui/win_cat_truck.png?v=2" alt="" draggable="false" />
+            </div>
+          </div>
+        </div>
+
+        <div id="win-skill-box" class="win-skill-box">
+          <div id="win-skill-label" class="win-skill-label tr-text">New Skill</div>
+          <div class="win-skill-bar-wrap">
+            <div class="win-skill-track">
+              <div id="win-skill-fill" class="win-skill-fill" style="width:0%"></div>
+              <span id="win-skill-text" class="win-skill-text tr-text">0%</span>
+            </div>
+            <div class="win-skill-icon-wrap">
+              <div id="win-skill-burst" class="win-skill-burst"></div>
+              <img id="win-skill-icon" class="win-skill-icon" src="art/new_ui/booster_magnifier.png" alt="" draggable="false" />
+            </div>
+          </div>
+        </div>
+
+        <div class="win-roulette-wrap">
+          <div class="win-roulette-bar">
+            <img class="win-roulette-img" src="art/new_ui/win_roulette.png" alt="" draggable="false" />
+            <div class="win-roulette-labels">
+              <span class="tr-text">x2</span>
+              <span class="tr-text">x3</span>
+              <span class="tr-text">x5</span>
+              <span class="tr-text">x3</span>
+              <span class="tr-text">x2</span>
+            </div>
+          </div>
+          <img id="win-roulette-ptr" class="win-roulette-ptr" src="art/new_ui/win_pointer.png?v=2" alt="" draggable="false" />
+        </div>
+
+        <div class="win-btn-row">
+          <button id="win-continue-btn" class="win-act-btn win-btn-next" type="button">
+            <img class="win-btn-bg" src="art/new_ui/btn_green.png?v=2" alt="" draggable="false" />
+            <span class="tr-text">Next Level</span>
+          </button>
+          <button id="win-ad-btn" class="win-act-btn win-btn-ad" type="button">
+            <img class="win-btn-bg" src="art/new_ui/btn_orange.png?v=2" alt="" draggable="false" />
+            <span class="win-ad-content">
+              <img class="win-ad-ic" src="art/new_ui/icon_ad.png?v=2" alt="" draggable="false" />
+              <img class="win-ad-coin" src="art/new_ui/win_coin_paw.png?v=2" alt="" draggable="false" />
+              <span id="win-ad-amount" class="tr-text">150</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <canvas id="dialog-vfx-canvas"></canvas>
+
+    <!-- 1:1 SplashArt Loading Curtain -->
+    <div id="loading-curtain">
+      <img class="load-splash" src="art/ui/splash_art.png" alt="" draggable="false" />
+      <div class="load-shade"></div>
+      <img class="load-logo" src="art/dialogs/logo_full.png" alt="Tidy Room" draggable="false" />
+      <div class="load-bottom">
+        <div class="load-bar-track">
+          <div id="load-bar-fill"></div>
+          <span id="load-caption" class="tr-text">Loading...</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/art-config.js?v=6"></script>
+  <script src="data/audio-data.js?v=4"></script>
+  <script src="data/localization.js?v=2"></script>
+  <script src="data/shapes.js"></script>
+  <script src="data/levels.js?v=2"></script>
+  <script src="js/tween.js"></script>
+  <script src="js/audio.js?v=10"></script>
+  <script src="js/vfx.js?v=28"></script>
+  <script src="js/ui.js?v=69"></script>
+  <script src="js/lv1-story.js?v=15"></script>
+  <script src="js/cat-endings.js?v=21"></script>
+  <script src="js/demo-variants.js?v=2"></script>
+  <script src="js/game.js?v=45"></script>
+  <script src="js/cheat.js?v=31"></script>
+  <script>
+    window.addEventListener("load", function () {
+      if (!window.TIDY_ART || !window.Game) {
+        var cap = document.getElementById("load-caption");
+        if (cap) cap.textContent = "Please extract all files before opening!";
+      }
+    });
+  </script>
+</body>
+</html>

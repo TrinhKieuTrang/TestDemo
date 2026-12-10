@@ -1,0 +1,2019 @@
+/* ============================================================================
+   Tidy Room — Mathematical 1:1 Cozy UI Override (man_play.psd 1080x1920 & Demo/)
+   1cqw = 10.8px on 1080px PSD width | 1cqh = 19.2px on 1920px PSD height
+   ============================================================================ */
+
+#game-shell.new-ui-theme {
+  container-type: size;
+  background-color: #f7ead1;
+  background-image: none;
+}
+
+/* Cozy warm brown outline typography (1:1 man_play.psd Poetsen One) */
+#game-shell.new-ui-theme,
+#game-shell.new-ui-theme button,
+#game-shell.new-ui-theme input {
+  font-family: 'Poetsen One', 'Baloo2', 'Nunito', sans-serif;
+}
+
+#game-shell.new-ui-theme .tr-text {
+  font-family: 'Poetsen One', 'Baloo2', 'Nunito', sans-serif !important;
+  font-weight: 400 !important;
+  color: #fffdf7;
+  -webkit-text-stroke: 0.44cqw #6b3b18;
+  paint-order: stroke fill;
+  text-shadow: 0 0.3cqw 0 #562d10;
+  letter-spacing: 0.02cqw;
+}
+
+#game-shell.new-ui-theme .tr-text-navy,
+#game-shell.new-ui-theme .tr-text-green {
+  font-family: 'Poetsen One', 'Baloo2', 'Nunito', sans-serif !important;
+  font-weight: 400 !important;
+  color: #6e3714;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+}
+
+/* ================= TOP HUD BAR (1:1 man_play.psd) ================= */
+#game-shell.new-ui-theme #hud-top {
+  height: auto !important;
+  padding-top: 1.48cqw !important;
+}
+
+#game-shell.new-ui-theme #hud-top .top-bar-row {
+  position: relative;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.48cqw !important;
+  height: 9.63cqw !important;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+/* Coin pill: 9-slice art/new_ui/coin_bar_bg.png (92x72) + art/new_ui/coin_paw.png (88x88) */
+#game-shell.new-ui-theme #hud-coin-pill {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 19.54cqw !important;
+  min-width: 19.54cqw !important;
+  height: 6.76cqw !important;
+  padding: 0 1.2cqw 0 5.8cqw !important;
+  margin-left: 1.76cqw !important;
+  background-color: transparent !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 100% 100% !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  opacity: 1 !important;
+  transform: none !important;
+  pointer-events: auto;
+  box-sizing: border-box;
+}
+
+#game-shell.new-ui-theme #hud-coin-pill .hc-coin {
+  position: absolute;
+  left: -2.4cqw;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8.4cqw;
+  height: 8.4cqw;
+  object-fit: contain;
+  filter: none !important;
+}
+
+#game-shell.new-ui-theme #hud-coin-pill span,
+#game-shell.new-ui-theme #hud-coin-pill span.tr-text {
+  position: static !important;
+  font-size: 3.45cqw !important;
+  font-weight: 400 !important;
+  color: #a7582c !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  line-height: 1;
+}
+
+/* Level pill: 9-slice art/new_ui/level_bg.png (68x60) */
+#game-shell.new-ui-theme #level-badge {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 19.2cqw !important;
+  min-width: 19.2cqw !important;
+  height: 6.1cqw !important;
+  padding: 0 1.6cqw !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 100% 100% !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box;
+}
+
+/* #58 Level 1: OutF 5px rgb(127,90,75) = #7f5a4b, no drop shadow (2x stroke width with paint-order: stroke fill = exact 5px outside) */
+#game-shell.new-ui-theme #level-badge span {
+  position: static !important;
+  transform: none !important;
+  font-size: 3.95cqw !important;
+  font-weight: 400 !important;
+  color: #ffffff !important;
+  -webkit-text-stroke: 0.926cqw #7f5a4b !important;
+  paint-order: stroke fill !important;
+  text-shadow: none !important;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+#game-shell.new-ui-theme #timer-pill {
+  display: none !important;
+}
+
+/* Settings gear: #37 [960,16,1064,120] = 104x104, DrSh rgba(0,0,0,0.16) 6px 90deg blur 1px */
+#game-shell.new-ui-theme #hud-top .top-bar-row {
+  z-index: 65;
+}
+
+#game-shell.new-ui-theme .hud-right-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  pointer-events: auto;
+  z-index: 66;
+}
+
+#game-shell.new-ui-theme #pause-btn {
+  width: 9.63cqw !important;
+  height: 9.63cqw !important;
+  padding: 0 !important;
+  border: none !important;
+  background: none !important;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.14s ease;
+}
+
+#game-shell.new-ui-theme #pause-btn:active {
+  transform: scale(0.9);
+}
+
+#game-shell.new-ui-theme #pause-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0.56cqw 0.09cqw rgba(0, 0, 0, 0.16)) !important;
+  transition: transform 0.26s cubic-bezier(0.22, 1.2, 0.36, 1);
+}
+
+#game-shell.new-ui-theme #pause-btn.open img {
+  transform: rotate(60deg);
+}
+
+/* Dropdown 3 buttons (Music, Sound, Vibrate): 1:1 Demo 2D art style (outlined glossy green squircle) */
+#settings-dropdown {
+  position: absolute;
+  top: 10.4cqw;
+  right: 0.9cqw;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5cqw;
+  z-index: 70;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-2cqw) scale(0.92);
+  transform-origin: top center;
+  transition: opacity 0.18s ease, transform 0.22s cubic-bezier(0.22, 1.25, 0.36, 1);
+}
+
+#settings-dropdown.open {
+  pointer-events: auto;
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.sd-btn {
+  position: relative;
+  width: 7.8cqw;
+  height: 7.8cqw;
+  border: 0.5cqw solid #50750a;
+  border-radius: 2.2cqw;
+  background: #bff45b;
+  box-shadow: inset 0 -0.74cqw 0 #95c636;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0 0 0.45cqw 0;
+  box-sizing: border-box;
+  transition: transform 0.12s ease;
+  pointer-events: auto;
+}
+
+.sd-btn:active {
+  transform: scale(0.92) translateY(0.2cqw);
+}
+
+.sd-btn .sd-ic {
+  width: 5.5cqw;
+  height: 5.1cqw;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.sd-btn .sd-slash {
+  position: absolute;
+  width: 6.8cqw;
+  height: 4.8cqw;
+  object-fit: contain;
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  pointer-events: none;
+}
+
+.sd-btn.off .sd-slash {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ================= 3 CARDBOARD ORDER BOXES (1:1 Demo Art) ================= */
+#game-shell.new-ui-theme #baskets-row {
+  position: relative !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: 19.8cqw !important;
+  margin: 2.13cqw 0 0 !important;
+  pointer-events: none;
+}
+
+#game-shell.new-ui-theme .basket-slot {
+  position: absolute !important;
+  top: 0 !important;
+  width: 23.3cqw !important;
+  height: 19.5cqw !important;
+  transform: translateX(-50%);
+  transition: none !important;
+  pointer-events: auto;
+}
+
+#game-shell.new-ui-theme .basket-root {
+  position: relative !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+}
+
+#game-shell.new-ui-theme .basket-box-img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  object-fit: fill !important;
+  filter: drop-shadow(0 0.5cqw 0.7cqw rgba(74, 42, 16, 0.22));
+}
+
+#game-shell.new-ui-theme .basket-lid-img {
+  position: absolute !important;
+  top: 0 !important;
+  left: 50% !important;
+  width: 100% !important;
+  height: 8.45cqw !important;
+  transform: translateX(-50%);
+  object-fit: fill !important;
+  z-index: 4 !important;
+}
+
+#game-shell.new-ui-theme .basket-info {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  pointer-events: none !important;
+  z-index: 3 !important;
+}
+
+#game-shell.new-ui-theme.tut-spotlight-active #hud-top {
+  z-index: auto !important;
+  transform: none !important;
+  will-change: auto !important;
+}
+
+#game-shell.new-ui-theme.tut-spotlight-active #booster-bar {
+  transform: none !important;
+}
+
+#game-shell.new-ui-theme.tut-spotlight-active #baskets-row,
+#game-shell.new-ui-theme.tut-spotlight-active #tutorial-layer {
+  z-index: auto !important;
+  transform: none !important;
+}
+
+#game-shell.new-ui-theme.tut-spotlight-active #hud-top .top-bar-row,
+#game-shell.new-ui-theme.tut-spotlight-active #tray-area,
+#game-shell.new-ui-theme.tut-spotlight-active .basket-slot {
+  z-index: 12 !important;
+}
+
+#game-shell.new-ui-theme.tut-spotlight-active #tutorial-spotlight {
+  z-index: 48 !important;
+}
+
+#game-shell.new-ui-theme.tut-spotlight-active .basket-slot.tut-basket-focus {
+  z-index: 49 !important;
+  filter: brightness(1.05) drop-shadow(0 0 1.3cqw rgba(255, 232, 155, 0.58));
+}
+
+#game-shell.new-ui-theme .basket-name {
+  position: absolute !important;
+  top: 13.5% !important;
+  height: 24% !important;
+  left: 5% !important;
+  right: 5% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  font-size: 3.0cqw !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+  color: #964416 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  z-index: 5;
+}
+
+/* Order box item icon: uniform 360-deg white sticker stroke (~0.60cqw) rendered on <canvas> in ui.js (works on http://, file://, and DemoLV1.html) */
+#game-shell.new-ui-theme .basket-preview-img {
+  position: absolute !important;
+  left: 50% !important;
+  top: 66.5% !important;
+  transform: translate(-50%, -50%) !important;
+  width: auto !important;
+  height: auto !important;
+  max-width: 12.7cqw !important;
+  max-height: 10.0cqw !important;
+  object-fit: contain !important;
+  filter: none !important;
+  pointer-events: none;
+  z-index: 4;
+}
+
+#game-shell.new-ui-theme .basket-count {
+  position: absolute !important;
+  right: -1.1cqw !important;
+  bottom: -0.55cqw !important;
+  left: auto !important;
+  top: auto !important;
+  transform: none !important;
+  min-width: 8.1cqw !important;
+  width: auto !important;
+  height: 4.9cqw !important;
+  padding: 0 1.3cqw !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background-color: transparent !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 100% 100% !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+  font-size: 2.9cqw !important;
+  font-weight: 400 !important;
+  color: #964416 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  line-height: 1 !important;
+  z-index: 6;
+}
+
+#game-shell.new-ui-theme .basket-locked {
+  position: relative !important;
+  width: 100% !important;
+  height: 100% !important;
+  align-items: center;
+  justify-content: center;
+}
+
+#game-shell.new-ui-theme .basket-locked .lock-box-img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: fill !important;
+  filter: saturate(0.45) brightness(0.84) drop-shadow(0 0.5cqw 0.7cqw rgba(74, 42, 16, 0.24));
+}
+
+#game-shell.new-ui-theme .basket-locked .lock-box-padlock {
+  position: relative !important;
+  z-index: 3;
+  width: 6.2cqw !important;
+  height: 7.0cqw !important;
+  object-fit: contain !important;
+  margin-bottom: 2.2cqw !important;
+  filter: drop-shadow(0 0.3cqw 0.4cqw rgba(0, 0, 0, 0.35));
+}
+
+#game-shell.new-ui-theme .basket-unlock-pill {
+  position: absolute !important;
+  bottom: 0.9cqw !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  z-index: 5 !important;
+  width: auto !important;
+  height: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.6cqw !important;
+  padding: 0.45cqw 1.8cqw !important;
+  background: #fdf4df !important;
+  border: 0.45cqw solid #8a552a !important;
+  border-radius: 999px !important;
+  font-size: 2.5cqw !important;
+  font-weight: 900 !important;
+  color: #7c441c !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+}
+
+#game-shell.new-ui-theme .basket-unlock-pill img {
+  width: 3.2cqw !important;
+  height: 3.2cqw !important;
+  object-fit: contain !important;
+}
+
+#game-shell.new-ui-theme .basket-seal {
+  position: absolute !important;
+  left: 50% !important;
+  top: 64% !important;
+  width: 9.2cqw !important;
+  height: 9.2cqw !important;
+  transform: translate(-50%, -50%) scale(0);
+  z-index: 7 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+#game-shell.new-ui-theme .basket-seal .seal-bg {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+#game-shell.new-ui-theme .basket-seal .seal-check {
+  display: none !important;
+}
+
+/* ================= 7-SLOT WOODEN/CREAM DOCK (1:1 Demo/image.png) ================= */
+/* Tray bar: [138,357,942,492] => 804x135 (74.44cqw x 12.50cqw), 7 slots 104x103 (9.63cqw x 9.54cqw) gap 7px (0.65cqw) */
+#game-shell.new-ui-theme #tray-area {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.35cqh !important;
+  padding: 0 !important;
+  height: 12.6cqw !important;
+}
+
+#game-shell.new-ui-theme #tray-bar {
+  position: relative;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.65cqw !important;
+  padding: 1.39cqw 1.67cqw !important;
+  width: 74.44cqw !important;
+  height: 12.50cqw !important;
+  background: url('../art/new_ui/tray_bar_bg.png?v=2') center / 100% 100% no-repeat !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 0.4cqw 0.7cqw rgba(70, 38, 12, 0.2));
+}
+
+#game-shell.new-ui-theme .tray-slot {
+  position: relative !important;
+  width: 9.63cqw !important;
+  height: 9.54cqw !important;
+  min-width: 9.63cqw !important;
+  min-height: 9.54cqw !important;
+  border-radius: 0 !important;
+  background: url('../art/new_ui/tray_slot_open.png?v=2') center / 100% 100% no-repeat !important;
+  border: none !important;
+  box-shadow: none !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 0 !important;
+}
+
+#game-shell.new-ui-theme .tray-slot.locked {
+  background: url('../art/new_ui/tray_slot_locked.png?v=2') center / 100% 100% no-repeat !important;
+}
+
+#game-shell.new-ui-theme .tray-slot-item {
+  max-width: 7.6cqw;
+  max-height: 7.6cqw;
+  object-fit: contain;
+}
+
+#game-shell.new-ui-theme .tray-slot-lock {
+  position: absolute !important;
+  inset: 0 !important;
+  background: none !important;
+  background-image: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  display: none;
+  align-items: center !important;
+  justify-content: center !important;
+  cursor: pointer;
+}
+
+#game-shell.new-ui-theme .tray-slot.locked .tray-slot-lock {
+  display: flex;
+}
+
+#game-shell.new-ui-theme .tray-slot-lock .lock-padlock-ic {
+  width: 6.02cqw;
+  height: 7.13cqw;
+  object-fit: contain;
+  filter: none;
+}
+
+#game-shell.new-ui-theme .tray-slot-lock .slot-cost,
+#game-shell.new-ui-theme .tray-slot-lock .lock-coin-ic {
+  display: none !important;
+}
+
+/* EGO bucket + shifted tray: balanced 6cqw margins & 2.6cqw breathing gap */
+#game-shell.new-ui-theme #tray-bar.ego-shifted {
+  width: 73.0cqw !important;
+  height: 12.1cqw !important;
+  padding: 1.2cqw 1.45cqw !important;
+  gap: 0.55cqw !important;
+  transform: translateX(-7.5cqw) !important;
+  box-sizing: border-box !important;
+}
+
+#game-shell.new-ui-theme #tray-bar.ego-shifted .tray-slot {
+  width: 9.5cqw !important;
+  height: 9.4cqw !important;
+  min-width: 9.5cqw !important;
+  min-height: 9.4cqw !important;
+}
+
+#game-shell.new-ui-theme #tray-bar.ego-shifted .tray-slot-item {
+  max-width: 7.4cqw;
+  max-height: 7.4cqw;
+}
+
+#game-shell.new-ui-theme #ego-bucket {
+  right: 6.0cqw !important;
+  left: auto !important;
+  top: 50% !important;
+  width: 12.4cqw !important;
+  height: 13.5cqw !important;
+}
+
+#game-shell.new-ui-theme #ego-bucket .ego-peeks {
+  left: 12% !important;
+  right: 12% !important;
+  top: 4% !important;
+  height: 44% !important;
+}
+
+#game-shell.new-ui-theme #ego-bucket .ego-peek-icon {
+  width: 4.6cqw !important;
+  height: 4.6cqw !important;
+}
+
+#game-shell.new-ui-theme #ego-bucket .ego-count {
+  top: 58.5% !important;
+  left: 50% !important;
+  font-size: 3.4cqw !important;
+  line-height: 1 !important;
+  padding: 0 !important;
+  min-width: 0 !important;
+  height: auto !important;
+}
+
+#game-shell.new-ui-theme #ego-popup,
+#game-shell.new-ui-theme #ego-tooltip {
+  right: 6.0cqw !important;
+}
+
+/* ================= 3 FLOATING BOOSTER BUTTONS (1:1 man_play.psd) ================= */
+/* Boosters: [148,1693,350,1895], [440,1693,642,1895], [732,1693,934,1895] => 202x202 (18.7cqw), gap 90px (8.33cqw) */
+#game-shell.new-ui-theme #booster-bar {
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 1.3cqh !important;
+  height: 19.6cqw !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8.33cqw !important;
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  pointer-events: none;
+}
+
+#game-shell.new-ui-theme .booster-btn {
+  position: relative !important;
+  left: auto !important;
+  right: auto !important;
+  top: auto !important;
+  bottom: auto !important;
+  transform: none !important;
+  width: 18.7cqw !important;
+  height: 18.7cqw !important;
+  cursor: pointer;
+  pointer-events: auto;
+  display: none !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: transform 0.14s ease;
+}
+
+#game-shell.new-ui-theme .booster-btn.unlocked {
+  display: flex !important;
+}
+
+#game-shell.new-ui-theme .booster-btn:active {
+  transform: scale(0.92) !important;
+}
+
+#game-shell.new-ui-theme .booster-btn .b-frame {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  transform: none !important;
+  z-index: 1 !important;
+  filter: drop-shadow(0 0.8cqw 1.0cqw rgba(72, 38, 12, 0.34));
+}
+
+#game-shell.new-ui-theme .booster-btn .b-icon {
+  position: relative !important;
+  left: auto !important;
+  top: auto !important;
+  transform: none !important;
+  z-index: 2;
+  width: 12.0cqw !important;
+  height: 12.2cqw !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 0.4cqw 0.4cqw rgba(72, 38, 12, 0.22));
+}
+
+#game-shell.new-ui-theme .booster-btn .b-glow {
+  position: absolute;
+  inset: -3cqw;
+  width: calc(100% + 6cqw);
+  height: calc(100% + 6cqw);
+  object-fit: contain;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#game-shell.new-ui-theme .booster-btn.armed .b-glow {
+  opacity: 1;
+}
+
+#game-shell.new-ui-theme .booster-badge-count {
+  position: absolute !important;
+  top: -1.4cqw !important;
+  right: -1.4cqw !important;
+  left: auto !important;
+  bottom: auto !important;
+  width: 6.39cqw !important;
+  height: 6.3cqw !important;
+  border-radius: 50% !important;
+  background: linear-gradient(180deg, #f36b63 0%, #d8433b 100%) !important;
+  border: 0.55cqw solid #6b3322 !important;
+  box-shadow: 0 0.4cqw 0.6cqw rgba(52, 22, 10, 0.32) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.1cqw !important;
+  font-weight: 400 !important;
+  color: #fff !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: 0 0.2cqw 0 rgba(88, 22, 18, 0.65) !important;
+  z-index: 5;
+}
+
+#game-shell.new-ui-theme .booster-badge-add {
+  position: absolute !important;
+  top: -1.4cqw !important;
+  right: -1.4cqw !important;
+  left: auto !important;
+  bottom: auto !important;
+  width: 6.39cqw !important;
+  height: 6.39cqw !important;
+  z-index: 5;
+}
+
+#game-shell.new-ui-theme .booster-badge-free {
+  display: none !important;
+}
+
+/* ================= YUNA OPENING 2-BUBBLE CHAT (1:1 Demo/image (1).png) ================= */
+/* Bubble 1: [38,129,1045,405] (W=93.2cqw, Y=6.7cqh), Bubble 2: [38,424,1045,709] (gap 1cqh), Tap: Y=92.1cqh */
+#game-shell.new-ui-theme #lv1-dialog-stage {
+  position: absolute;
+  inset: 0;
+  z-index: 55;
+  background: rgba(16, 11, 7, 0.56);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6.7cqh 3.4cqw 5.7cqh;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+#game-shell.new-ui-theme #lv1-dialog-stage.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.lv1-yuna-stack {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.0cqh;
+  align-items: center;
+}
+
+.lv1-yuna-bubble {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  object-fit: contain;
+  opacity: 0;
+  transform: translateY(3.2cqw) scale(0.93);
+  transition: opacity 0.45s ease, transform 0.50s cubic-bezier(0.22, 1.18, 0.36, 1);
+  filter: drop-shadow(0 1.0cqw 2.4cqw rgba(0, 0, 0, 0.34));
+}
+
+.lv1-yuna-bubble.shown {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+#lv1-dlg-tap-hint {
+  font-size: 3.7cqw;
+  font-weight: 400 !important;
+  color: #fffdf8;
+  -webkit-text-stroke: 0.52cqw #6b3b18;
+  paint-order: stroke fill;
+  text-shadow: 0 0.35cqw 0.7cqw rgba(48, 22, 6, 0.45);
+  animation: yunaTapPulse 1.35s ease-in-out infinite;
+  user-select: none;
+}
+
+@keyframes yunaTapPulse {
+  0%, 100% { opacity: 0.72; transform: scale(0.97); }
+  50% { opacity: 1; transform: scale(1.03); }
+}
+
+/* ================= TUTORIAL OVERLAY & POPUP (1:1 Demo/image (2).png) ================= */
+/* Fit text snugly with warm 2-layer caramel-cream card & clean warm-brown outline text */
+#game-shell.new-ui-theme #tutorial-layer {
+  z-index: 48 !important;
+}
+
+#game-shell.new-ui-theme #tutorial-bubble {
+  width: max-content !important;
+  min-width: 0 !important;
+  max-width: 82cqw !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 1.55cqw 3.6cqw 1.75cqw !important;
+  background: linear-gradient(180deg, #fff5dc 0%, #ffe6b2 100%) !important;
+  border: 0.9cqw solid #d9954e !important;
+  outline: 0.45cqw solid #7c421a !important;
+  border-radius: 3.2cqw !important;
+  box-shadow: inset 0 0.4cqw 0 rgba(255, 252, 240, 0.85), 0 0.85cqw 1.6cqw rgba(32, 16, 4, 0.32) !important;
+  filter: none !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: pre-line !important;
+  text-wrap: balance;
+  font-family: 'Poetsen One', 'Baloo2', 'Nunito', sans-serif !important;
+  font-size: 3.9cqw !important;
+  font-weight: 400 !important;
+  line-height: 1.22 !important;
+  color: #fffdf8 !important;
+  -webkit-text-stroke: 0.62cqw #8a4919 !important;
+  paint-order: stroke fill !important;
+  text-shadow: 0 0.28cqw 0 #6b3510 !important;
+  z-index: 50 !important;
+  box-sizing: border-box;
+}
+
+#game-shell.new-ui-theme #tut-tap-hand {
+  width: 12.5cqw !important;
+  height: 12.6cqw !important;
+  transform-origin: 14.4% 4% !important;
+  z-index: 51 !important;
+}
+
+#game-shell.new-ui-theme #tut-tap-hand img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  transform-origin: 14.4% 4%;
+  filter: drop-shadow(0 0.7cqw 1.2cqw rgba(0, 0, 0, 0.48));
+}
+
+#game-shell.new-ui-theme #tut-tap-hand.tapping img {
+  animation: tutHandTapPoke 0.85s ease-in-out infinite !important;
+}
+
+@keyframes tutHandTapPoke {
+  0%, 100% {
+    transform: translate(5px, 6px) scale(1);
+  }
+  42%, 54% {
+    transform: translate(0, 0) scale(0.9);
+  }
+}
+
+/* ================= WIN SCREEN (1:1 Demo/image (3).png) ================= */
+#game-shell.new-ui-theme #win-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  overflow: hidden;
+  background: rgba(14, 10, 6, 0.72) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s ease;
+}
+
+#game-shell.new-ui-theme #win-overlay.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#game-shell.new-ui-theme .win-coin-bar {
+  position: absolute;
+  top: calc(1.4cqh + 1.9cqw);
+  left: 3.7cqw;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 19.54cqw;
+  min-width: 19.54cqw;
+  height: 6.76cqw;
+  padding: 0 1.2cqw 0 5.8cqw;
+  background-color: transparent !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-size: 100% 100% !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box;
+  transition: transform 0.1s ease;
+}
+
+#game-shell.new-ui-theme .win-coin-bar.bump {
+  transform: scale(1.1);
+}
+
+#game-shell.new-ui-theme .win-coin-bar .hc-coin {
+  position: absolute;
+  left: -2.4cqw;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8.4cqw;
+  height: 8.4cqw;
+  object-fit: contain;
+  filter: none !important;
+}
+
+#game-shell.new-ui-theme .win-coin-bar #win-top-coin-val {
+  position: static !important;
+  font-size: 3.05cqw !important;
+  font-weight: 400 !important;
+  color: #733a16 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  line-height: 1;
+}
+
+.win-confetti-bg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  opacity: 0.94;
+}
+
+.win-new-stage {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 13.5cqh 3cqw 9.0cqh;
+  box-sizing: border-box;
+}
+
+.win-perfect-title {
+  width: 60.0cqw;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 1.0cqw 2.0cqw rgba(0, 0, 0, 0.4));
+  animation: winTitlePop 0.45s cubic-bezier(0.22, 1.3, 0.36, 1) both;
+}
+
+@keyframes winTitlePop {
+  0% { opacity: 0; transform: scale(0.65) translateY(-3cqw); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.win-reward-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.8cqw;
+  margin-top: 4.5cqh;
+}
+
+#win-coin-amount {
+  font-size: 6.9cqw;
+  font-weight: 400 !important;
+  color: #ffffff;
+  -webkit-text-stroke: 0.72cqw #6b3c1a;
+  paint-order: stroke fill;
+  text-shadow: 0 0.5cqw 0 #4f2a10;
+  line-height: 1;
+}
+
+.win-reward-coin {
+  width: 9.26cqw;
+  height: 9.72cqw;
+  object-fit: contain;
+  filter: drop-shadow(0 0.6cqw 0.8cqw rgba(0, 0, 0, 0.35));
+}
+
+.win-truck-wrap {
+  position: relative;
+  width: 73.8cqw;
+  margin-top: 1.2cqh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.win-truck-smoke-canvas {
+  position: absolute;
+  left: -45%;
+  top: -35%;
+  width: 190%;
+  height: 170%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.win-truck-mover {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+}
+
+.win-truck-shadow-img {
+  position: absolute;
+  bottom: -1.2cqh;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 92%;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  opacity: 1;
+  will-change: transform, opacity;
+}
+
+.win-truck-body {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  transform-origin: 50% 82%;
+  will-change: transform;
+}
+
+.win-truck-img {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 1.2cqw 2.4cqw rgba(0, 0, 0, 0.3));
+}
+
+/* Skill unlock progress bar: [217,1280,863,1353] = 59.8cqw x 6.76cqw */
+.win-skill-box {
+  width: 59.8cqw;
+  margin-top: 2.6cqh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8cqh;
+}
+
+.win-skill-box.hidden {
+  display: none !important;
+}
+
+.win-skill-label {
+  font-size: 3.4cqw;
+  font-weight: 400 !important;
+  color: #fffdf8;
+  -webkit-text-stroke: 0.52cqw #5e3518;
+  paint-order: stroke fill;
+  text-shadow: 0 0.25cqw 0 #4a270f;
+}
+
+.win-skill-bar-wrap {
+  position: relative;
+  width: 100%;
+  height: 7.41cqw;
+  display: flex;
+  align-items: center;
+  background: url('../art/new_ui/win_skill_plate.png?v=2') center / 100% 100% no-repeat;
+  padding: 1.11cqw;
+  box-sizing: border-box;
+}
+
+.win-skill-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  background: transparent;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.win-skill-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: 999px;
+  border-style: solid;
+  border-width: 0;
+  border-image-source: url('../art/new_ui/win_skill_fill.png?v=2');
+  border-image-slice: 0 36 0 36 fill;
+  border-image-width: 0 3.33cqw 0 3.33cqw;
+  border-image-repeat: stretch;
+  overflow: hidden;
+}
+
+.win-skill-fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.55) 50%, transparent 75%);
+  transform: translateX(-100%);
+  animation: skillShimmer 1.6s ease-in-out infinite;
+}
+
+@keyframes skillShimmer {
+  0% { transform: translateX(-110%); }
+  60%, 100% { transform: translateX(130%); }
+}
+
+.win-skill-text {
+  position: relative;
+  z-index: 2;
+  font-size: 3.45cqw;
+  font-weight: 400 !important;
+  color: #ffffff;
+  -webkit-text-stroke: 0.55cqw #5a3216;
+  paint-order: stroke fill;
+}
+
+.win-skill-icon-wrap {
+  position: absolute;
+  right: -3.2cqw;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 11.2cqw;
+  height: 11.2cqw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+}
+
+.win-skill-burst {
+  position: absolute;
+  inset: -3.2cqw;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 240, 130, 0.95) 0%, rgba(255, 200, 64, 0.55) 45%, transparent 72%);
+  opacity: 0;
+  transform: scale(0.3);
+  pointer-events: none;
+}
+
+.win-skill-burst.active {
+  animation: skillBurstAnim 0.72s cubic-bezier(0.22, 1.2, 0.36, 1) forwards;
+}
+
+@keyframes skillBurstAnim {
+  0% { opacity: 0; transform: scale(0.35); }
+  35% { opacity: 1; transform: scale(1.35); }
+  100% { opacity: 0; transform: scale(1.85); }
+}
+
+.win-skill-icon {
+  position: relative;
+  width: 10.6cqw;
+  height: 10.6cqw;
+  object-fit: contain;
+  z-index: 2;
+  filter: drop-shadow(0 0.4cqw 0.6cqw rgba(0, 0, 0, 0.35));
+  transition: transform 0.25s cubic-bezier(0.22, 1.35, 0.36, 1), opacity 0.2s ease;
+}
+
+.win-skill-icon.pop-unlock {
+  animation: skillIconPop 0.58s cubic-bezier(0.22, 1.4, 0.36, 1);
+}
+
+@keyframes skillIconPop {
+  0% { transform: scale(1) rotate(0deg); }
+  35% { transform: scale(1.42) rotate(-10deg); filter: drop-shadow(0 0 1.6cqw #ffe44d); }
+  68% { transform: scale(0.92) rotate(6deg); }
+  100% { transform: scale(1.06) rotate(0deg); filter: drop-shadow(0 0 0.9cqw rgba(255, 224, 96, 0.7)); }
+}
+
+.win-skill-icon.swap-out {
+  transform: scale(0.35) rotate(-18deg);
+  opacity: 0;
+}
+
+.win-skill-icon.swap-in {
+  animation: skillSwapIn 0.42s cubic-bezier(0.22, 1.35, 0.36, 1) forwards;
+}
+
+@keyframes skillSwapIn {
+  0% { transform: scale(0.35) rotate(14deg); opacity: 0; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+/* Roulette multiplier bar: [209,1385,871,1516] = 61.3cqw x 12.13cqw */
+.win-roulette-wrap {
+  position: relative;
+  width: 61.3cqw;
+  margin-top: 1.4cqh;
+  padding-bottom: 3.0cqw;
+}
+
+.win-roulette-bar {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 662 / 131;
+}
+
+.win-roulette-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.win-roulette-labels {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  align-items: center;
+  justify-items: center;
+  padding: 0 3%;
+  pointer-events: none;
+}
+
+#game-shell.new-ui-theme .win-roulette-labels span.tr-text,
+.win-roulette-labels span {
+  font-size: 4.35cqw;
+  font-weight: 400 !important;
+  line-height: 1;
+  color: #ffffff;
+  -webkit-text-stroke: 0.92cqw #703a17;
+  paint-order: stroke fill;
+  text-shadow: none;
+  margin-top: -0.6cqw;
+}
+
+#game-shell.new-ui-theme .win-roulette-labels span.tr-text:nth-child(1),
+#game-shell.new-ui-theme .win-roulette-labels span.tr-text:nth-child(5),
+.win-roulette-labels span:nth-child(1),
+.win-roulette-labels span:nth-child(5) {
+  -webkit-text-stroke-color: #891e2b;
+}
+
+#game-shell.new-ui-theme .win-roulette-labels span.tr-text:nth-child(2),
+#game-shell.new-ui-theme .win-roulette-labels span.tr-text:nth-child(4),
+.win-roulette-labels span:nth-child(2),
+.win-roulette-labels span:nth-child(4) {
+  -webkit-text-stroke-color: #703a17;
+}
+
+#game-shell.new-ui-theme .win-roulette-labels span.tr-text:nth-child(3),
+.win-roulette-labels span:nth-child(3) {
+  -webkit-text-stroke-color: #36730b;
+}
+
+.win-roulette-ptr {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6.3cqw;
+  height: 5.93cqw;
+  object-fit: contain;
+  z-index: 4;
+  filter: drop-shadow(0 0.4cqw 0.6cqw rgba(0, 0, 0, 0.4));
+}
+
+/* Bottom side-by-side buttons: 1:1 demo art (368x192 => 34.4cqw x 17.95cqw, inner color face 32.5x15.6cqw) */
+.win-btn-row {
+  position: relative;
+  width: 72.6cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3.8cqw;
+  margin-top: auto;
+  padding-top: 1.2cqh;
+}
+
+#game-shell.new-ui-theme #win-continue-btn,
+#game-shell.new-ui-theme .win-act-btn {
+  position: relative !important;
+  left: auto !important;
+  right: auto !important;
+  top: auto !important;
+  bottom: auto !important;
+  transform: none !important;
+  flex: 1 1 0;
+  width: auto !important;
+  height: auto !important;
+  aspect-ratio: 368 / 192;
+  border: none !important;
+  background: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  cursor: pointer;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: transform 0.12s ease;
+}
+
+#game-shell.new-ui-theme #win-continue-btn:active,
+#game-shell.new-ui-theme .win-act-btn:active {
+  transform: scale(0.94) !important;
+}
+
+.win-act-btn .win-btn-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+  filter: drop-shadow(0 0.8cqw 1.2cqw rgba(0, 0, 0, 0.35));
+}
+
+#game-shell.new-ui-theme .win-act-btn > span.tr-text,
+.win-act-btn > span {
+  position: relative;
+  z-index: 2;
+  font-size: 5.45cqw;
+  font-weight: 400 !important;
+  line-height: 1;
+  white-space: nowrap;
+  color: #ffffff;
+  -webkit-text-stroke: 0.96cqw #55a618;
+  paint-order: stroke fill;
+  text-shadow: none;
+  letter-spacing: 0.01cqw;
+  margin-top: -2.2cqw;
+}
+
+#game-shell.new-ui-theme .win-act-btn > span.win-ad-content,
+.win-ad-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65cqw;
+  margin-top: -2.2cqw;
+  -webkit-text-stroke: 0;
+  text-shadow: none;
+}
+
+.win-ad-ic {
+  width: 7.8cqw;
+  height: 7.1cqw;
+  object-fit: contain;
+}
+
+.win-ad-coin {
+  width: 7.6cqw;
+  height: 7.95cqw;
+  object-fit: contain;
+}
+
+#game-shell.new-ui-theme #win-ad-amount.tr-text,
+#win-ad-amount {
+  font-size: 6.1cqw;
+  font-weight: 400 !important;
+  line-height: 1;
+  white-space: nowrap;
+  color: #ffffff;
+  -webkit-text-stroke: 1.05cqw #cf6d09;
+  paint-order: stroke fill;
+  text-shadow: none;
+  letter-spacing: 0.01cqw;
+}
+
+/* ================= LOSE SCREEN (1:1 Demo/image (4).png) ================= */
+#game-shell.new-ui-theme #dialog-backdrop {
+  background: rgba(14, 10, 6, 0.72);
+}
+
+#game-shell.new-ui-theme #dialog-content-host {
+  width: 100% !important;
+  max-width: none !important;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lose-new-stage {
+  position: relative;
+  width: 100%;
+  height: 100cqh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 11.2cqh 4cqw 6.8cqh;
+  box-sizing: border-box;
+}
+
+.lose-confetti-bg {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  opacity: 0.78;
+}
+
+.lose-title-img {
+  position: relative;
+  z-index: 2;
+  width: 84.7cqw;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 1.0cqw 2.0cqw rgba(0, 0, 0, 0.45));
+  transform-origin: 50% 65%;
+  animation: loseTitleDrop 0.58s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes loseTitleDrop {
+  0% {
+    opacity: 0;
+    transform: translateY(-10cqh) scale(1.12, 0.88) rotate(-3deg);
+  }
+  42% {
+    opacity: 1;
+    transform: translateY(1.2cqh) scale(1.06, 0.90) rotate(1.6deg);
+  }
+  68% {
+    transform: translateY(-0.6cqh) scale(0.97, 1.03) rotate(-0.8deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1, 1) rotate(0deg);
+  }
+}
+
+.lose-cat-wrap {
+  position: relative;
+  z-index: 2;
+  width: 62.5cqw;
+  margin-top: 6cqh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lose-cat-shadow {
+  position: absolute;
+  left: 50%;
+  bottom: 2.5%;
+  width: 78%;
+  height: 15%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(28, 12, 4, 0.52) 0%, rgba(28, 12, 4, 0.22) 55%, rgba(28, 12, 4, 0) 100%);
+  transform: translateX(-50%) scale(0.45);
+  opacity: 0;
+  pointer-events: none;
+  z-index: 1;
+  will-change: transform, opacity;
+}
+
+.lose-cat-img {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 1.2cqw 2.2cqw rgba(0, 0, 0, 0.35));
+  transform-origin: 50% 84%;
+  will-change: transform, opacity;
+}
+
+.lose-vfx-canvas {
+  position: absolute;
+  left: -38%;
+  top: -55%;
+  width: 176%;
+  height: 195%;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.lose-subtitle {
+  position: relative;
+  z-index: 2;
+  margin-top: 4.5cqh;
+  font-size: 5.1cqw;
+  font-weight: 400 !important;
+  color: #ffffff;
+  -webkit-text-stroke: 0.62cqw #4a2a14;
+  paint-order: stroke fill;
+  text-shadow: 0 0.35cqw 0.7cqw rgba(0, 0, 0, 0.45);
+  animation: loseSubIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) 0.48s both;
+}
+
+@keyframes loseSubIn {
+  0% {
+    opacity: 0;
+    transform: translateY(2.2cqh) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.lose-retry-btn {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  width: 34.4cqw;
+  aspect-ratio: 368 / 192;
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.12s ease;
+  animation:
+    loseBtnIn 0.46s cubic-bezier(0.22, 1.32, 0.36, 1) 0.64s both,
+    loseBtnPulse 2.2s ease-in-out 1.2s infinite;
+}
+
+@keyframes loseBtnIn {
+  0% {
+    opacity: 0;
+    transform: translateY(3cqh) scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes loseBtnPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.038);
+  }
+}
+
+.lose-retry-btn:active {
+  transform: scale(0.94);
+}
+
+.lose-retry-btn img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  filter: drop-shadow(0 0.8cqw 1.2cqw rgba(0, 0, 0, 0.38));
+}
+
+#game-shell.new-ui-theme .lose-retry-btn span.tr-text,
+#game-shell.new-ui-theme .lose-retry-btn span,
+.lose-retry-btn span {
+  position: relative;
+  z-index: 2;
+  font-size: 5.65cqw;
+  font-weight: 400 !important;
+  line-height: 1;
+  color: #ffffff;
+  -webkit-text-stroke: 0.98cqw #55a618;
+  paint-order: stroke fill;
+  text-shadow: none;
+  letter-spacing: 0.01cqw;
+  margin-top: -2.2cqw;
+  white-space: nowrap;
+}
+
+/* ================= COZY POPUP DIALOGS (1:1 UI_full_slot.psd DEMO THEME) ================= */
+#game-shell.new-ui-theme .dialog-card,
+#game-shell.new-ui-theme .dialog-card--med,
+#game-shell.new-ui-theme .dialog-card--short {
+  width: 81.2cqw !important;
+  max-width: 81.2cqw !important;
+  min-height: 93.0cqw !important;
+  background: url('../art/new_ui/popup_frame_extra_slot.png') center / 100% 100% no-repeat !important;
+  border: none !important;
+  outline: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 1.4cqw 2.8cqw rgba(28, 12, 2, 0.42)) !important;
+  padding: 12.2cqw 6.2cqw 8.8cqw !important;
+  color: #6b3b18 !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+}
+
+#game-shell.new-ui-theme .dialog-ribbon {
+  background: url('../art/new_ui/popup_ribbon_orange.png') center / 100% 100% no-repeat !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 0.5cqw 0.8cqw rgba(58, 24, 4, 0.25)) !important;
+  width: 57.6cqw !important;
+  min-width: 57.6cqw !important;
+  max-width: 74cqw !important;
+  height: 15.2cqw !important;
+  padding: 0 3.2cqw 1.6cqw !important;
+  top: -5.4cqw !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-family: 'Poetsen One', 'Baloo2', 'Nunito', sans-serif !important;
+  font-size: 5.65cqw !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  color: #ffffff !important;
+  -webkit-text-stroke: 0.92cqw #7c3b0e !important;
+  paint-order: stroke fill !important;
+  text-shadow: 0 0.4cqw 0 #5c2906 !important;
+  box-sizing: border-box !important;
+}
+
+#game-shell.new-ui-theme .dialog-close-btn,
+#game-shell.new-ui-theme .fail-close-plain {
+  background: url('../art/new_ui/popup_close_pink.png?v=2') center / 100% 100% no-repeat !important;
+  border: none !important;
+  border-radius: 0 !important;
+  width: 11.6cqw !important;
+  height: 11.6cqw !important;
+  top: 1.4cqw !important;
+  right: -0.6cqw !important;
+  box-shadow: none !important;
+  filter: drop-shadow(0 0.45cqw 0.75cqw rgba(58, 16, 28, 0.34)) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+}
+
+#game-shell.new-ui-theme .dialog-close-btn::after,
+#game-shell.new-ui-theme .fail-close-plain::after {
+  content: none !important;
+  display: none !important;
+}
+
+#game-shell.new-ui-theme .dialog-inner-box {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  width: 100% !important;
+  height: 32.3cqw !important;
+  margin: 0 auto !important;
+  overflow: visible !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+#game-shell.new-ui-theme .dialog-inner-box .dialog-sun {
+  display: none !important;
+}
+
+#game-shell.new-ui-theme .mini-tray-pill {
+  margin-top: 0 !important;
+  filter: none !important;
+}
+
+#game-shell.new-ui-theme .mini-slot-cell {
+  background: url('../art/new_ui/popup_slot_cell.png') center / 100% 100% no-repeat !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-sizing: border-box !important;
+}
+
+#game-shell.new-ui-theme .slot-fx-burst {
+  display: none !important;
+}
+
+#game-shell.new-ui-theme .mini-tray-badge {
+  right: -3.2cqw !important;
+  bottom: -2.8cqw !important;
+  width: 13.6cqw !important;
+  height: 9.5cqw !important;
+}
+
+#game-shell.new-ui-theme .dialog-desc,
+#game-shell.new-ui-theme .dialog-inner-caption {
+  color: #d97b17 !important;
+  font-family: 'Poetsen One', 'Baloo2', 'Nunito', sans-serif !important;
+  font-size: 4.35cqw !important;
+  font-style: normal !important;
+  line-height: 1.22 !important;
+  font-weight: 400 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  margin: 3.8cqw auto 8.6cqw !important;
+  padding: 0 1.2cqw !important;
+}
+
+#game-shell.new-ui-theme .dlg-btn,
+#game-shell.new-ui-theme .dlg-btn-green,
+#game-shell.new-ui-theme .dlg-btn-play,
+#game-shell.new-ui-theme .dlg-btn-play-wide {
+  background: url('../art/new_ui/popup_btn_buy_green.png') center / 100% 100% no-repeat !important;
+  border: none !important;
+  box-shadow: none !important;
+  width: 34.4cqw !important;
+  min-width: 34.4cqw !important;
+  height: 16.4cqw !important;
+  min-height: 16.4cqw !important;
+  padding: 0 2.2cqw 1.0cqw !important;
+  gap: 1.3cqw !important;
+  margin: 0 auto !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-family: 'Poetsen One', 'Baloo2', 'Nunito', sans-serif !important;
+  font-size: 5.5cqw !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  color: #ffffff !important;
+  -webkit-text-stroke: 0.78cqw #3b8a16 !important;
+  paint-order: stroke fill !important;
+  text-shadow: 0 0.36cqw 0 #2b6b0c !important;
+  filter: drop-shadow(0 0.55cqw 0.85cqw rgba(52, 24, 6, 0.24));
+  box-sizing: border-box !important;
+}
+
+#game-shell.new-ui-theme .dlg-btn-blue,
+#game-shell.new-ui-theme .dlg-btn-red {
+  background: url('../art/new_ui/btn_orange.png?v=2') center / 100% 100% no-repeat !important;
+  border: none !important;
+  box-shadow: none !important;
+  min-height: 13.6cqw;
+  font-family: 'Poetsen One', 'Baloo2', 'Nunito', sans-serif !important;
+  font-weight: 400 !important;
+  color: #fffdf8 !important;
+  -webkit-text-stroke: 0.6cqw #5d3316 !important;
+  paint-order: stroke fill !important;
+  text-shadow: 0 0.28cqw 0 #48260e !important;
+  filter: drop-shadow(0 0.6cqw 1.0cqw rgba(52, 24, 6, 0.28));
+}
+
+#game-shell.new-ui-theme .dlg-btn .btn-coin-ic {
+  width: 7.4cqw !important;
+  height: 7.4cqw !important;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+#game-shell.new-ui-theme .coins-pill-btn,
+#game-shell.new-ui-theme .coins-pill-btn.fail-pos,
+#game-shell.new-ui-theme .coins-pill-btn.win-pos {
+  position: absolute !important;
+  top: calc(1.4cqh + 1.9cqw) !important;
+  left: 3.7cqw !important;
+  right: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 19.4cqw !important;
+  min-width: 19.4cqw !important;
+  height: 6.0cqw !important;
+  padding: 0 0.8cqw 0 6.0cqw !important;
+  background: linear-gradient(180deg, #fffaf0 0%, #fcebd0 100%) !important;
+  border: 0.52cqw solid #8c4e22 !important;
+  border-radius: 999px !important;
+  box-shadow: inset 0 0.3cqw 0 rgba(255, 255, 255, 0.85), 0 0.4cqw 0.7cqw rgba(72, 38, 12, 0.2) !important;
+  filter: none !important;
+  box-sizing: border-box !important;
+}
+
+#game-shell.new-ui-theme .fullscreen-dlg .coins-pill-btn {
+  top: calc(1.4cqh + 1.9cqw - 18px) !important;
+  left: calc(3.7cqw - 18px) !important;
+}
+
+#game-shell.new-ui-theme .coins-pill-btn .cp-coin-wrap {
+  position: absolute !important;
+  left: -2.0cqw !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 7.2cqw !important;
+  height: 7.4cqw !important;
+  pointer-events: none !important;
+}
+
+#game-shell.new-ui-theme .coins-pill-btn .cp-coin {
+  width: 7.2cqw !important;
+  height: 7.4cqw !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 0.3cqw 0.4cqw rgba(72, 38, 12, 0.25)) !important;
+}
+
+#game-shell.new-ui-theme .coins-pill-btn .cp-val {
+  position: static !important;
+  font-family: 'Poetsen One', 'Baloo2', 'Nunito', sans-serif !important;
+  font-size: 3.05cqw !important;
+  font-weight: 400 !important;
+  color: #733a16 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: none !important;
+  line-height: 1 !important;
+}
+
+#game-shell.new-ui-theme .toggle-circle-btn {
+  background: url('../art/new_ui/sd_btn_bg.png') center / 100% 100% no-repeat !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Magic Hand Armed Panel (New Cozy UI, positioned below tray so it never overlaps boosters/HUD) */
+#game-shell.new-ui-theme #magic-hand-pill {
+  top: calc(1.8cqh + 46.5cqw) !important;
+  bottom: auto !important;
+  left: 50% !important;
+  width: max-content !important;
+  max-width: 86cqw !important;
+  height: auto !important;
+  min-height: 11.4cqw !important;
+  padding: 2.0cqw 4.6cqw 2.0cqw 12.6cqw !important;
+  background: linear-gradient(180deg, #fff5dc 0%, #ffe6b2 100%) !important;
+  border: 1.0cqw solid #d9954e !important;
+  outline: 0.48cqw solid #7c421a !important;
+  border-radius: 3.8cqw !important;
+  box-shadow: inset 0 0.45cqw 0 rgba(255, 252, 240, 0.9), 0 0.9cqw 1.8cqw rgba(32, 16, 4, 0.30) !important;
+  filter: none !important;
+  pointer-events: none !important;
+  z-index: 28 !important;
+  box-sizing: border-box !important;
+}
+
+#game-shell.new-ui-theme #magic-hand-pill .mh-bg {
+  display: none !important;
+}
+
+#game-shell.new-ui-theme #magic-hand-pill .mh-ic {
+  left: 2.2cqw !important;
+  top: 50% !important;
+  transform: translateY(-52%) !important;
+  width: 9.0cqw !important;
+  height: 9.0cqw !important;
+  filter: drop-shadow(0 0.35cqw 0.45cqw rgba(76, 36, 10, 0.28));
+}
+
+#game-shell.new-ui-theme #magic-hand-pill span {
+  font-family: 'Poetsen One', 'Baloo2', 'Nunito', sans-serif !important;
+  font-size: 3.35cqw !important;
+  font-weight: 400 !important;
+  line-height: 1.2 !important;
+  color: #7c3f16 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: 0 0.2cqw 0 rgba(255, 252, 240, 0.85) !important;
+  text-align: left !important;
+}
+
+/* HUD Toast Panel (Cozy warm cream & caramel art matching #tutorial-bubble / #magic-hand-pill) */
+#game-shell.new-ui-theme #hud-toast,
+#game-shell.new-ui-theme #hud-toast.toast-covered,
+#game-shell.new-ui-theme #hud-toast.toast-one-slot,
+#game-shell.new-ui-theme #hud-toast.toast-not-enough {
+  top: calc(1.8cqh + 46.5cqw) !important;
+  gap: 1.8cqw !important;
+  width: max-content !important;
+  min-width: 0 !important;
+  max-width: 86cqw !important;
+  min-height: 0 !important;
+  padding: 1.45cqw 3.0cqw 1.55cqw 2.3cqw !important;
+  background: linear-gradient(180deg, #fff5dc 0%, #ffe6b2 100%) !important;
+  border: 0.85cqw solid #d9954e !important;
+  outline: 0.42cqw solid #7c421a !important;
+  border-radius: 3.1cqw !important;
+  box-shadow:
+    inset 0 0.4cqw 0 rgba(255, 252, 240, 0.9),
+    0 0.75cqw 1.4cqw rgba(32, 16, 4, 0.28) !important;
+  font-family: 'Poetsen One', 'Baloo2', 'Nunito', sans-serif !important;
+  font-size: 3.6cqw !important;
+  font-weight: 400 !important;
+  line-height: 1.15 !important;
+  color: #7c3f16 !important;
+  -webkit-text-stroke: 0 !important;
+  text-shadow: 0 0.2cqw 0 rgba(255, 252, 240, 0.85) !important;
+  box-sizing: border-box !important;
+}
+
+#game-shell.new-ui-theme #hud-toast .toast-cross-ic {
+  width: 5.0cqw !important;
+  height: 5.0cqw !important;
+  object-fit: contain !important;
+  flex: 0 0 auto !important;
+  filter: drop-shadow(0 0.25cqw 0.35cqw rgba(76, 36, 10, 0.28)) !important;
+}
+
+#game-shell.new-ui-theme #hud-toast .toast-caution-ic {
+  width: 5.4cqw !important;
+  height: 5.4cqw !important;
+  object-fit: contain !important;
+  flex: 0 0 auto !important;
+  filter: drop-shadow(0 0.25cqw 0.35cqw rgba(76, 36, 10, 0.26)) !important;
+}
+
+/* Keep Cheat FAB away from Settings gear at top-right */
+#game-shell.new-ui-theme #cheat-toggle-fab {
+  top: auto !important;
+  bottom: 13cqh !important;
+  right: 1.8cqw !important;
+}
+
+/* Clean Loading Curtain in Cozy Theme */
+#game-shell.new-ui-theme #loading-curtain {
+  background: #f7ead1;
+}
+
+/* Tray Item Category Label Bubble (appears below tray slot on land & on tap) */
+#tray-item-label {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 42;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 64px;
+  padding: 5px 14px 6px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #fff2df 0%, #fce3c3 78%, #f3cfa4 100%);
+  border: 2px solid #7d563b;
+  box-shadow:
+    inset 0 -2px 0 rgba(196, 134, 78, 0.35),
+    0 3px 7px rgba(74, 42, 16, 0.22);
+  transform-origin: 50% 0%;
+  will-change: transform, opacity;
+}
+
+#tray-item-label .tray-label-arrow {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  background: #fff1dc;
+  border-top: 2px solid #7d563b;
+  border-left: 2px solid #7d563b;
+  border-top-left-radius: 2px;
+  transform: rotate(45deg);
+}
+
+#tray-item-label .tray-label-text {
+  position: relative;
+  z-index: 1;
+  font-family: "Poetsen One", "Baloo2", "Nunito", sans-serif;
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #5e3a22;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
+#game-shell.new-ui-theme #tray-item-label {
+  min-width: 11.2cqw;
+  padding: 0.85cqw 2.4cqw 1.0cqw;
+  border-radius: 1.8cqw;
+  border-width: 0.4cqw;
+}
+
+#game-shell.new-ui-theme #tray-item-label .tray-label-arrow {
+  top: -1.0cqw;
+  width: 1.65cqw;
+  height: 1.65cqw;
+  margin-left: -0.825cqw;
+  border-top-width: 0.4cqw;
+  border-left-width: 0.4cqw;
+}
+
+#game-shell.new-ui-theme #tray-item-label .tray-label-text {
+  font-size: 2.55cqw;
+}
+
+#game-shell.new-ui-theme .tray-slot:not(.locked) {
+  cursor: pointer;
+}

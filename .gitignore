@@ -1,0 +1,7 @@
+AI_Output/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+DemoGame.html
+DemoLV1.html
